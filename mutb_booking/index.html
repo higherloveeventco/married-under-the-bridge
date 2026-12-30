@@ -99,7 +99,8 @@ footer a{color:var(--gold-deep);}
   button{width:100%;}
 }
 </style>
-<style>.after-send{margin-top:1.6rem;scroll-margin-bottom:2rem;}</style>
+<style>input,select,textarea{scroll-margin:7rem 0;}
+.after-send{margin-top:1.6rem;scroll-margin-bottom:2rem;}</style>
 </head>
 <body>
 
@@ -107,13 +108,13 @@ footer a{color:var(--gold-deep);}
   <div class="wrap">
     <span class="mark">Married <em>Under the Bridge</em></span>
     <h1>Your booking details.</h1>
-    <p>Thank you for booking with us. This is the one long form you will fill in, and everything here helps us build your day properly. It takes about ten minutes. If you are unsure about anything, leave it and we will work it out together.</p>
+    <p>Thank you for booking with us. This is the one long form you will fill in, and everything here helps us build your day properly. It takes about ten minutes. Questions with a star need an answer, even if it is “not sure yet.” We can work out the rest together.</p>
   </div>
 </header>
 
 <div class="wrap">
 
-  <form id="booking-form" action="https://formspree.io/f/myeyvoak" method="POST" novalidate>
+  <form id="booking-form" action="https://formspree.io/f/myeyvoak" method="POST">
     <input type="hidden" name="_subject" value="MUTB booking details">
     <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
 
