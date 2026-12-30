@@ -99,6 +99,7 @@ footer a{color:var(--gold-deep);}
   button{width:100%;}
 }
 </style>
+<style>.after-send{margin-top:1.6rem;scroll-margin-bottom:2rem;}</style>
 </head>
 <body>
 
@@ -111,9 +112,6 @@ footer a{color:var(--gold-deep);}
 </header>
 
 <div class="wrap">
-
-  <div class="msg" data-fs-success hidden>Thank you. Everything has come through, and Kylie will be in touch if anything needs clarifying.</div>
-  <div class="err" data-fs-error></div>
 
   <form id="booking-form" action="https://formspree.io/f/myeyvoak" method="POST" novalidate>
     <input type="hidden" name="_subject" value="MUTB booking details">
@@ -335,11 +333,26 @@ footer a{color:var(--gold-deep);}
     <button type="submit" data-fs-submit-btn>Send booking details</button>
   </form>
 
+  <div class="after-send">
+  <div class="msg" data-fs-success role="status" hidden>Thank you. Everything has come through, and Kylie will be in touch if anything needs clarifying.</div>
+  <div class="err" data-fs-error></div>
+  </div>
+
   <footer>
     Questions about any of this? Email <a href="mailto:hello@higherloveeventco.com">hello@higherloveeventco.com</a> or text Kylie at <a href="sms:+15032178500">503-217-8500</a>.
   </footer>
 </div>
 
+<script>
+  // Bring the confirmation (or an error) into view under the button.
+  (function () {
+    var box = document.querySelector('.after-send');
+    if (!box || !window.MutationObserver) return;
+    new MutationObserver(function () {
+      if (box.offsetHeight > 0) box.scrollIntoView({ block: 'nearest' });
+    }).observe(box, { attributes: true, childList: true, characterData: true, subtree: true });
+  })();
+</script>
 <script>
   window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
   formspree('initForm', { formElement: '#booking-form', formId: 'myeyvoak' });
