@@ -230,6 +230,19 @@ nav{background:rgba(31,30,27,.97);border-bottom-color:rgba(245,240,232,.08);}
   }
 }
 </script>
+<style>@media(max-width:520px){.grid{grid-template-columns:1fr 1fr!important;}}</style>
+<!-- GOOGLE ANALYTICS -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JR9P9TCKD5"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-JR9P9TCKD5');
+document.addEventListener('click',function(e){
+  var c=e.target.closest&&e.target.closest('a[href*="calendar.app.google"]');
+  if(c)gtag('event','book_call_click',{page_path:location.pathname});
+});
+</script>
 </head>
 
 <body>
@@ -244,9 +257,9 @@ nav{background:rgba(31,30,27,.97);border-bottom-color:rgba(245,240,232,.08);}
     <a class="nav-logo" href="/">Married <span>Under the Bridge</span></a>
     <ul class="nav-links">
       <li><a href="/#packages">Packages</a></li>
-      <li><a href="/#dates">Dates</a></li>
+      <li><a href="/#included">Included</a></li>
       <li><a href="/real-weddings" aria-current="page">Photos</a></li>
-      <li><a href="/#after">After You Book</a></li>
+      <li><a href="/#kylie">Meet Kylie</a></li>
       <li><a href="/faq">FAQ</a></li>
       <li><a href="/#dates" class="nav-cta">Check your date</a></li>
     </ul>
@@ -255,16 +268,19 @@ nav{background:rgba(31,30,27,.97);border-bottom-color:rgba(245,240,232,.08);}
 </nav>
 
 <div id="mob-menu">
-  <a href="/#glance">The Short Version</a>
   <a href="/#packages">Packages</a>
-  <a href="/#ceremony-options">Ceremony Options</a>
-  <a href="/#dates">Dates</a>
-  <a href="/real-weddings">Photos</a>
-  <a href="/#after">After You Book</a>
   <a href="/#included">What's Included</a>
+  <a href="/real-weddings">Photos</a>
+  <a href="/#experience">How the Day Flows</a>
+  <a href="/#ceremony-options">Ceremony Spots</a>
+  <a href="/#quotes">Reviews</a>
   <a href="/#kylie">Meet Kylie</a>
+  <a href="/#vendors">Vendor Team</a>
+  <a href="/#addons">Add-ons</a>
+  <a href="/#after">How It Works</a>
   <a href="/faq">FAQ</a>
   <a href="/#dates">Check your date</a>
+  <a href="https://www.higherloveeventco.com">Higher Love</a>
 </div>
 
 <main id="main-content">
@@ -403,7 +419,7 @@ nav{background:rgba(31,30,27,.97);border-bottom-color:rgba(245,240,232,.08);}
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow">In their words</span>
-      <h2>What couples say.</h2>
+      <h2>What people say.</h2>
       <p>Married Under the Bridge is new, so these are Google reviews of Higher Love, who plans and runs your day.</p>
     </div>
 
@@ -463,14 +479,18 @@ nav{background:rgba(31,30,27,.97);border-bottom-color:rgba(245,240,232,.08);}
       <div class="foot-col">
         <p class="foot-col-label">Explore</p>
         <ul>
-          <li><a href="/#glance">The Short Version</a></li>
           <li><a href="/#packages">Packages</a></li>
-          <li><a href="/#ceremony-options">Ceremony Options</a></li>
-          <li><a href="/#dates">Available Dates</a></li>
+          <li><a href="/#included">What's Included</a></li>
           <li><a href="/real-weddings">Photos</a></li>
-          <li><a href="/#after">After You Book</a></li>
+          <li><a href="/#experience">How the Day Flows</a></li>
+          <li><a href="/#ceremony-options">Ceremony Spots</a></li>
+          <li><a href="/#quotes">Reviews</a></li>
           <li><a href="/#kylie">Meet Kylie</a></li>
+          <li><a href="/#vendors">Vendor Team</a></li>
+          <li><a href="/#addons">Add-ons</a></li>
+          <li><a href="/#after">How It Works</a></li>
           <li><a href="/faq">FAQ</a></li>
+          <li><a href="/#dates">Check your date</a></li>
         </ul>
       </div>
       <div class="foot-col">
