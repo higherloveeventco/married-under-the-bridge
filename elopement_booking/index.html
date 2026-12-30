@@ -115,7 +115,7 @@ footer a{color:var(--gold-deep);}
   <div class="msg" data-fs-success hidden>Thank you. Everything has come through, and Kylie will be in touch if anything needs clarifying.</div>
   <div class="err" data-fs-error></div>
 
-  <form id="booking-form" action="https://formspree.io/f/YOUR-BOOKING-FORM-ID" method="POST" novalidate>
+  <form id="booking-form" action="https://formspree.io/f/myeyvoak" method="POST" novalidate>
     <input type="hidden" name="Package" value="Just the Two of Us">
     <input type="hidden" name="_subject" value="MUTB booking details, Just the Two of Us">
     <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -283,7 +283,6 @@ footer a{color:var(--gold-deep);}
         <label class="addon"><input type="checkbox" name="Add-ons" value="Digital videography (from $500)"><span class="nm">Digital videography</span><span class="pr">From $500</span></label>
         <label class="addon"><input type="checkbox" name="Add-ons" value="Super 8 videography (from $1,000)"><span class="nm">Super 8 videography</span><span class="pr">From $1,000</span></label>
         <label class="addon"><input type="checkbox" name="Add-ons" value="35mm film photography ($35)"><span class="nm">35mm film photography</span><span class="pr">$35</span></label>
-        <label class="addon"><input type="checkbox" name="Add-ons" value="Full photo gallery ($35)"><span class="nm">Full photo gallery</span><span class="pr">$35</span></label>
         <label class="addon"><input type="checkbox" name="Add-ons" value="Polaroid camera with film ($50)"><span class="nm">Polaroid camera with film</span><span class="pr">$50</span></label>
         <label class="addon"><input type="checkbox" name="Add-ons" value="Live event painting ($1,800)"><span class="nm">Live event painting</span><span class="pr">$1,800</span></label>
       </div>
@@ -311,6 +310,7 @@ footer a{color:var(--gold-deep);}
           <option>Google or another search</option>
           <option>A friend or a past client</option>
           <option>Another vendor</option>
+          <option>Met Kylie at Reservation Day</option>
           <option>Saw a wedding at Cathedral Park</option>
           <option>Somewhere else</option>
         </select>
@@ -327,7 +327,7 @@ footer a{color:var(--gold-deep);}
 
 <script>
   window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
-  formspree('initForm', { formElement: '#booking-form', formId: 'YOUR-BOOKING-FORM-ID' });
+  formspree('initForm', { formElement: '#booking-form', formId: 'myeyvoak' });
 </script>
 <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
 </body>
