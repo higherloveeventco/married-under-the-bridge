@@ -139,8 +139,9 @@ footer a{color:var(--gold-deep);}
           <span data-fs-error="email"></span>
         </div>
         <div class="field">
-          <label for="ph">Phone</label>
-          <input type="tel" id="ph" name="Phone" data-fs-field>
+          <label for="ph">Phone <span class="req">*</span></label>
+          <input type="tel" id="ph" name="Phone" required data-fs-field>
+          <span data-fs-error="Phone"></span>
         </div>
       </div>
       <div class="field">
