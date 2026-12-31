@@ -108,7 +108,7 @@ footer a{color:var(--gold-deep);}
   <div class="wrap">
     <span class="mark">Married <em>Under the Bridge</em></span>
     <h1>Your booking details.</h1>
-    <p>Thank you for booking Just the Two of Us. This is the one form you will fill in, and everything here helps us build your afternoon properly. It takes about five minutes. Questions with a star need an answer, even if it is “not sure yet.” We can work out the rest together.</p>
+    <p>We are so excited to plan your day with you. This is the one form you will fill in, and everything here helps us build your afternoon properly. It takes about five minutes. Questions with a star need an answer, even if it is “not sure yet.” We can work out the rest together.</p>
   </div>
 </header>
 
@@ -179,11 +179,11 @@ footer a{color:var(--gold-deep);}
 
     <fieldset>
       <legend>Your wedding</legend>
-      <p class="set-note">A specific day if you have one, otherwise a range or a few options in order of preference. <a href="https://marriedunderthebridge.com/faq#dates2027" target="_blank" rel="noopener">How 2027 dates work</a>.</p>
+      <p class="set-note">Please choose one of the dates we sent you. <a href="https://marriedunderthebridge.com/faq#dates2027" target="_blank" rel="noopener">How 2027 dates work</a>.</p>
       <div class="row">
         <div class="field">
           <label for="dt">Your wedding date <span class="req">*</span></label>
-          <input type="text" id="dt" name="Wedding date" required data-fs-field placeholder="A date, a range, or a few options">
+          <input type="text" id="dt" name="Wedding date" required data-fs-field placeholder="For example, Saturday, August 14, 2027">
           <span data-fs-error="Wedding date"></span>
         </div>
         <div class="field">
@@ -194,6 +194,24 @@ footer a{color:var(--gold-deep);}
             <option>Picnic table set up</option>
           </select>
         </div>
+      </div>
+      <div class="field" style="margin-top:1.6rem;">
+        <label for="st">Your start time <span class="req">*</span></label>
+        <select id="st" name="Start time" required>
+            <option value="">Please choose</option>
+            <option>12:00 PM</option>
+            <option>12:30 PM</option>
+            <option>1:00 PM</option>
+            <option>1:30 PM</option>
+            <option>2:00 PM</option>
+            <option>2:30 PM</option>
+            <option>3:00 PM</option>
+            <option>3:30 PM</option>
+            <option>4:00 PM</option>
+            <option>4:30 PM</option>
+            <option>5:00 PM</option>
+        </select>
+        <span class="hint">This is when your ceremony begins. The latest start is 5:00 PM, because your day lasts three hours and must finish by 8:00 PM.</span>
       </div>
       <div class="field" style="margin-top:1.6rem;">
         <label>Ceremony location <span class="req">*</span></label>
@@ -258,6 +276,14 @@ footer a{color:var(--gold-deep);}
           <label class="choice"><input type="checkbox" name="Drink preference" value="Ciders"><span>Ciders</span></label>
         </div>
         <span class="hint">We buy at the shop price and do not upcharge, and anything unspent is refunded to you after the wedding. <a href="https://marriedunderthebridge.com/faq#foodanddrink" target="_blank" rel="noopener">How the beverage allowance works</a>.</span>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Photos</legend>
+      <div class="field">
+        <label for="phr">Are there any photos you would love to have?</label>
+        <textarea id="phr" name="Photo requests" rows="3" data-fs-field placeholder="For example: a favorite pose, a detail, or a spot in the park."></textarea>
       </div>
     </fieldset>
 
